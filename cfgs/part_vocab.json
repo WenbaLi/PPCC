@@ -1,0 +1,198 @@
+{
+    "0": {
+        "part_id": 0,
+        "part_name": "airplane-body"
+    },
+    "1": {
+        "part_id": 1,
+        "part_name": "wings"
+    },
+    "2": {
+        "part_id": 2,
+        "part_name": "tail"
+    },
+    "3": {
+        "part_id": 3,
+        "part_name": "engine"
+    },
+    "4": {
+        "part_id": 4,
+        "part_name": "bag-handle"
+    },
+    "5": {
+        "part_id": 5,
+        "part_name": "cap-body"
+    },
+    "6": {
+        "part_id": 6,
+        "part_name": "peak"
+    },
+    "7": {
+        "part_id": 7,
+        "part_name": "panel"
+    },
+    "8": {
+        "part_id": 8,
+        "part_name": "roof"
+    },
+    "9": {
+        "part_id": 9,
+        "part_name": "hood"
+    },
+    "10": {
+        "part_id": 10,
+        "part_name": "car-wheels"
+    },
+    "11": {
+        "part_id": 11,
+        "part_name": "chair-body"
+    },
+    "12": {
+        "part_id": 12,
+        "part_name": "back"
+    },
+    "13": {
+        "part_id": 13,
+        "part_name": "chair-seat"
+    },
+    "14": {
+        "part_id": 14,
+        "part_name": "chair-leg"
+    },
+    "15": {
+        "part_id": 15,
+        "part_name": "arm"
+    },
+    "16": {
+        "part_id": 16,
+        "part_name": "earphone"
+    },
+    "17": {
+        "part_id": 17,
+        "part_name": "headband"
+    },
+    "18": {
+        "part_id": 18,
+        "part_name": "yoke"
+    },
+    "19": {
+        "part_id": 19,
+        "part_name": "head"
+    },
+    "20": {
+        "part_id": 20,
+        "part_name": "neck"
+    },
+    "21": {
+        "part_id": 21,
+        "part_name": "guitar-body"
+    },
+    "22": {
+        "part_id": 22,
+        "part_name": "blade"
+    },
+    "23": {
+        "part_id": 23,
+        "part_name": "knife-handle"
+    },
+    "24": {
+        "part_id": 24,
+        "part_name": "base"
+    },
+    "25": {
+        "part_id": 25,
+        "part_name": "shade"
+    },
+    "26": {
+        "part_id": 26,
+        "part_name": "canopy"
+    },
+    "27": {
+        "part_id": 27,
+        "part_name": "tube"
+    },
+    "28": {
+        "part_id": 28,
+        "part_name": "keyboard"
+    },
+    "29": {
+        "part_id": 29,
+        "part_name": "screen"
+    },
+    "30": {
+        "part_id": 30,
+        "part_name": "gas-tank"
+    },
+    "31": {
+        "part_id": 31,
+        "part_name": "motorbike-seat"
+    },
+    "32": {
+        "part_id": 32,
+        "part_name": "motorbike-wheels"
+    },
+    "33": {
+        "part_id": 33,
+        "part_name": "motorbike-handle"
+    },
+    "34": {
+        "part_id": 34,
+        "part_name": "light"
+    },
+    "35": {
+        "part_id": 35,
+        "part_name": "motorbike-body"
+    },
+    "36": {
+        "part_id": 36,
+        "part_name": "mug-handle"
+    },
+    "37": {
+        "part_id": 37,
+        "part_name": "mug-body"
+    },
+    "38": {
+        "part_id": 38,
+        "part_name": "barrel"
+    },
+    "39": {
+        "part_id": 39,
+        "part_name": "pistol-handle"
+    },
+    "40": {
+        "part_id": 40,
+        "part_name": "trigger"
+    },
+    "41": {
+        "part_id": 41,
+        "part_name": "rocket-body"
+    },
+    "42": {
+        "part_id": 42,
+        "part_name": "fin"
+    },
+    "43": {
+        "part_id": 43,
+        "part_name": "nose"
+    },
+    "44": {
+        "part_id": 44,
+        "part_name": "skateboard-wheels"
+    },
+    "45": {
+        "part_id": 45,
+        "part_name": "deck"
+    },
+    "46": {
+        "part_id": 46,
+        "part_name": "truck"
+    },
+    "47": {
+        "part_id": 47,
+        "part_name": "top"
+    },
+    "48": {
+        "part_id": 48,
+        "part_name": "table_leg"
+    }
+}

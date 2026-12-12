@@ -1,0 +1,46 @@
+optimizer : {
+  type: Adam,
+  kwargs: {
+  lr : 0.0001,
+  weight_decay : 0,
+  betas: [0.9, 0.999]
+}}
+
+scheduler: {
+  type: StepLR,
+  kwargs: {
+  step_size: 40,
+  gamma : 0.7
+}}
+
+dataset : {
+  train : { _base_: cfgs/dataset_configs/PCN.yaml,
+            others: {subset: 'train'}},
+  val : { _base_: cfgs/dataset_configs/PCN.yaml,
+            others: {subset: 'val'}},
+  test : { _base_: cfgs/dataset_configs/PCN.yaml,
+            others: {subset: 'test'}}}
+
+model : {
+  NAME: PointAttN,
+  dataset: ppc,
+  num_points: 2048,
+  encoder_channel: 64,
+  refine_channel: 128,
+  refine_ratio1: 4,
+  refine_ratio2: 8,
+  token_max_len: 32,
+  token_embed_dim: 128,
+  token_nhead: 4,
+  token_num_layers: 2,
+  category_vocab_path: cfgs/category_vocab.json,
+  part_vocab_path: cfgs/part_vocab.json,
+  topk_expert_counts: [4096, 8192, 16384],
+  topk_gate_loss_weight: 0.01,
+  pcn_num_sample_points: 5000}
+
+total_bs : 32
+step_per_update : 1
+max_epoch : 400
+
+consider_metric: CDL1
