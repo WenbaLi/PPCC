@@ -2,9 +2,9 @@
 
 ### Dataset
 
-Download the [PPCC dataset from Baidu Netdisk](https://pan.baidu.com/s/18nfJnLl0P-K52OAeO3aA-g?pwd=2027) using access code `2027`.
+Download the PPCC dataset from [Baidu Netdisk](https://pan.baidu.com/s/18nfJnLl0P-K52OAeO3aA-g?pwd=2027) using access code `2027`, or download `train.zip`, `test.zip`, and `val.zip` from [Hugging Face](https://huggingface.co/datasets/leeeba/PPCC/tree/main).
 
-Place the dataset under `data/PPCC/` relative to the project root. Each split contains input point clouds in `partial/` and ground-truth point clouds in `complete/`.
+Extract the dataset into `data/PPCC/` relative to the project root. Each split contains input point clouds in `partial/` and ground-truth point clouds in `complete/`.
 
 ```text
 data/
