@@ -1,66 +1,18 @@
 {
-    "02691156": {
-        "category_id": 0,
-        "category_name": "airplane"
-    },
-    "02958343": {
-        "category_id": 1,
-        "category_name": "car"
-    },
-    "03001627": {
-        "category_id": 2,
-        "category_name": "chair"
-    },
-    "03636649": {
-        "category_id": 3,
-        "category_name": "lamp"
-    },
-    "04379243": {
-        "category_id": 4,
-        "category_name": "table"
-    },
-    "02773838": {
-        "category_id": 5,
-        "category_name": "bag"
-    },
-    "02954340": {
-        "category_id": 6,
-        "category_name": "cap"
-    },
-    "03261776": {
-        "category_id": 7,
-        "category_name": "earphone"
-    },
-    "03467517": {
-        "category_id": 8,
-        "category_name": "guitar"
-    },
-    "03624134": {
-        "category_id": 9,
-        "category_name": "knife"
-    },
-    "03642806": {
-        "category_id": 10,
-        "category_name": "laptop"
-    },
-    "03790512": {
-        "category_id": 11,
-        "category_name": "motorbike"
-    },
-    "03797390": {
-        "category_id": 12,
-        "category_name": "mug"
-    },
-    "03948459": {
-        "category_id": 13,
-        "category_name": "pistol"
-    },
-    "04099429": {
-        "category_id": 14,
-        "category_name": "rocket"
-    },
-    "04225987": {
-        "category_id": 15,
-        "category_name": "skateboard"
-    }
+    "02691156": {"category_id": 0, "category_name": "airplane"},
+    "02958343": {"category_id": 1, "category_name": "car"},
+    "03001627": {"category_id": 2, "category_name": "chair"},
+    "03636649": {"category_id": 3, "category_name": "lamp"},
+    "04379243": {"category_id": 4, "category_name": "table"},
+    "02773838": {"category_id": 5, "category_name": "bag"},
+    "02954340": {"category_id": 6, "category_name": "cap"},
+    "03261776": {"category_id": 7, "category_name": "earphone"},
+    "03467517": {"category_id": 8, "category_name": "guitar"},
+    "03624134": {"category_id": 9, "category_name": "knife"},
+    "03642806": {"category_id": 10, "category_name": "laptop"},
+    "03790512": {"category_id": 11, "category_name": "motorbike"},
+    "03797390": {"category_id": 12, "category_name": "mug"},
+    "03948459": {"category_id": 13, "category_name": "pistol"},
+    "04099429": {"category_id": 14, "category_name": "rocket"},
+    "04225987": {"category_id": 15, "category_name": "skateboard"}
 }

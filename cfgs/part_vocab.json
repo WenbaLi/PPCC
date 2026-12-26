@@ -21,15 +21,15 @@
     },
     "5": {
         "part_id": 5,
-        "part_name": "cap-body"
+        "part_name": "bag-body"
     },
     "6": {
         "part_id": 6,
-        "part_name": "peak"
+        "part_name": "panel"
     },
     "7": {
         "part_id": 7,
-        "part_name": "panel"
+        "part_name": "peak"
     },
     "8": {
         "part_id": 8,
@@ -45,7 +45,7 @@
     },
     "11": {
         "part_id": 11,
-        "part_name": "chair-body"
+        "part_name": "car-body"
     },
     "12": {
         "part_id": 12,
@@ -193,6 +193,6 @@
     },
     "48": {
         "part_id": 48,
-        "part_name": "table_leg"
+        "part_name": "table-leg"
     }
 }
